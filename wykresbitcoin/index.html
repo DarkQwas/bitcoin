@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitcoin - wykres ceny</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="src/style.css">
+  </head>
+  <body>
+    <div id="options">
+    <h2>Cena Bitcoina (USD)</h2>
+
+    <label>
+      Ilość dni:
+      <select id="daysSelect">
+        <option value="1">1 dzień</option>
+        <option value="7" selected>7 dni</option>
+        <option value="14">14 dni</option>
+        <option value="31">31 dni</option>
+      </select>
+    </label>
+
+    <button id="loadBtn">Pokaż wykres</button>
+    </div>
+    <br><br>
+
+    <canvas id="btcChart" width="500" height="200"></canvas>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
